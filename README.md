@@ -4,7 +4,7 @@ Pocket synth for advent
 Combines day 8 and 6, its a music synthesizer on a pcb that blinks an led to its speaker.
 Allows customizable capacitance with its ne555p, customizable voltage, and amperage. Speaker can be any speaker, intentionally chosen to be a header.
 
-Pots and voltage regulators are also headers, estimated price is ~25, pretty good for a synth even if crappy, if I had more will power id make it customizable usb-pd, aswell as a op-amp.
+Pots are also headers, estimated price is ~25, pretty good for a synth even if crappy, if I had more will power id make it customizable usb-pd, aswell as a op-amp.
 
 For a speaker, works with any but I would recommend a piezo electric disc
 

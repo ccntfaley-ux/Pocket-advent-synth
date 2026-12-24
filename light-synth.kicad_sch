@@ -3338,6 +3338,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 127) (xy 101.6 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0978ee61-e590-4dbd-bc0a-2e430b722abe")
+	)
+	(wire
+		(pts
 			(xy 77.47 50.8) (xy 71.12 50.8)
 		)
 		(stroke
@@ -3478,7 +3488,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 156.21) (xy 100.33 167.64)
+			(xy 100.33 156.21) (xy 100.33 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3525,16 +3535,6 @@
 			(type default)
 		)
 		(uuid "1ed5ef69-d6ca-4b1f-a1b1-ce48205467c7")
-	)
-	(wire
-		(pts
-			(xy 102.87 101.6) (xy 102.87 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20820c80-a608-4cbb-b48a-6185198a0c97")
 	)
 	(wire
 		(pts
@@ -3918,6 +3918,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 167.64) (xy 143.51 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "721ba150-f59b-422a-baa6-cf0e6df1f5ca")
+	)
+	(wire
+		(pts
 			(xy 76.2 80.01) (xy 80.01 80.01)
 		)
 		(stroke
@@ -4018,13 +4028,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 96.52) (xy 156.21 96.52)
+			(xy 100.33 148.59) (xy 100.33 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8063a595-665e-4394-8955-3595e90be710")
+		(uuid "7f7ce9d3-d258-4c0c-97a9-93b55869491a")
 	)
 	(wire
 		(pts
@@ -4035,6 +4045,16 @@
 			(type default)
 		)
 		(uuid "8279d0f6-38ed-4c06-8007-fc919ea9938c")
+	)
+	(wire
+		(pts
+			(xy 160.02 104.14) (xy 160.02 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b5e1fe-9f2c-4f7c-8a29-45c337b52ceb")
 	)
 	(wire
 		(pts
@@ -4058,6 +4078,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 96.52) (xy 156.21 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8790450e-008b-4e2b-9dac-93eefd4e6cb6")
+	)
+	(wire
+		(pts
 			(xy 116.84 82.55) (xy 116.84 72.39)
 		)
 		(stroke
@@ -4078,7 +4108,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 157.48) (xy 143.51 171.45)
+			(xy 143.51 157.48) (xy 143.51 160.02)
 		)
 		(stroke
 			(width 0)
@@ -4248,7 +4278,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 113.03) (xy 160.02 102.87)
+			(xy 160.02 113.03) (xy 160.02 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4288,7 +4318,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 139.7) (xy 100.33 149.86)
+			(xy 100.33 139.7) (xy 100.33 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4415,6 +4445,16 @@
 			(type default)
 		)
 		(uuid "ba2b6848-e70d-4f98-b5ce-ec332223bb0e")
+	)
+	(wire
+		(pts
+			(xy 102.87 109.22) (xy 102.87 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd166570-abd5-4358-98b8-5a35eb14b503")
 	)
 	(wire
 		(pts
@@ -4668,16 +4708,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 119.38) (xy 101.6 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f72d6d56-7f98-45f6-adb2-cf0b9750c78d")
-	)
-	(wire
-		(pts
 			(xy 165.1 68.58) (xy 170.18 68.58)
 		)
 		(stroke
@@ -4705,6 +4735,16 @@
 			(type default)
 		)
 		(uuid "fd573f90-edc5-4af4-85bf-6c54cf7b9048")
+	)
+	(wire
+		(pts
+			(xy 100.33 165.1) (xy 100.33 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd5d397b-1774-451e-b54c-f4175ca40f78")
 	)
 	(wire
 		(pts
@@ -5011,7 +5051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 148.2852 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5557,7 +5597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 148.2852 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5836,7 +5876,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 125.4252 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6185,7 +6225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 125.4252 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6539,7 +6579,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 125.4252 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6660,6 +6700,110 @@
 			(project "light-synth"
 				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 160.02 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a93dee5-04e9-4f79-8433-55b0bdd0bbda")
+		(property "Reference" "D15"
+			(at 162.56 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D"
+			(at 162.56 109.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 160.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 160.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 160.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 160.02 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fac18ed8-cb81-4f8a-afa1-4d2df6ee6512")
+		)
+		(pin "1"
+			(uuid "fb3778a7-6034-4d5a-8be5-f360f68d533c")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -7134,7 +7278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 125.4252 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7257,6 +7401,110 @@
 			(project "light-synth"
 				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 100.33 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80416a09-1e2c-42e7-8e15-86406dd7aba6")
+		(property "Reference" "D11"
+			(at 102.87 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 102.87 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 100.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 100.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 100.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 100.33 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eb900972-4c78-429f-ac68-e0fe81f01bdb")
+		)
+		(pin "1"
+			(uuid "7569087f-4c0d-4f77-8328-a57e93732a59")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -7612,6 +7860,212 @@
 	)
 	(symbol
 		(lib_id "Device:D")
+		(at 143.51 163.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "975a52f9-cfc3-4293-936b-d73f262c4ca6")
+		(property "Reference" "D14"
+			(at 146.05 162.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 146.05 165.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 143.51 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "80d568c1-9002-45f8-b2da-6e8897ee2a50")
+		)
+		(pin "1"
+			(uuid "bf3bbf83-cf4f-44c8-8c98-56b284db2f0f")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 156.21 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97dc9df6-cf8a-4cb1-baaf-738e337ba762")
+		(property "Reference" "D16"
+			(at 156.21 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 156.21 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bcbf61e8-dea5-4427-ab3a-1ba868e1c303")
+		)
+		(pin "1"
+			(uuid "c93407bd-a730-40f8-b7ce-cd46f60d2103")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
 		(at 105.41 127 270)
 		(unit 1)
 		(body_style 1)
@@ -7792,6 +8246,110 @@
 			(project "light-synth"
 				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
 					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 100.33 161.29 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9dd76623-c6b6-406d-9128-180434428dc5")
+		(property "Reference" "D10"
+			(at 102.87 160.0199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 102.87 162.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8f493879-b899-4514-80b9-7b7e6203273f")
+		)
+		(pin "1"
+			(uuid "563ce9c2-0370-4b78-bfa2-ab4513d8063e")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -8174,7 +8732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 148.2852 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8568,7 +9126,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
 			(at 125.73 60.6552 0)
 			(hide yes)
 			(show_name no)
@@ -8617,6 +9175,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 102.87 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd90de7c-2379-4352-8842-5ecb93e1a8c2")
+		(property "Reference" "D13"
+			(at 105.41 104.1399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 105.41 106.6799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 102.87 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 102.87 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 102.87 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 102.87 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "da569d29-aedb-41f7-aba8-620e9cdfa34d")
+		)
+		(pin "1"
+			(uuid "2715d574-5cd3-4b08-8ec3-ec85d65a7a65")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 147.32 134.62 0)
 		(unit 1)
@@ -8650,7 +9312,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 148.2852 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -8814,7 +9476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 148.2852 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9182,7 +9844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 125.4252 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9225,6 +9887,110 @@
 			(project "light-synth"
 				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 101.6 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb80be1a-b5d6-45d4-8984-d7950646ff61")
+		(property "Reference" "D12"
+			(at 104.14 121.9199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 104.14 124.4599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_A-405_P2.54mm_Vertical_AnodeUp"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b5c07c70-0a58-451a-baf9-ec9d5154eab0")
+		)
+		(pin "1"
+			(uuid "d77dcf26-e426-4461-a662-fa946b1d9705")
+		)
+		(instances
+			(project "light-synth"
+				(path "/08194e85-bd68-4a19-8875-37c4ef03beff"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -9346,7 +10112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
 			(at 150.8252 57.15 0)
 			(hide yes)
 			(show_name no)

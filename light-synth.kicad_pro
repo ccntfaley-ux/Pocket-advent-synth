@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/home/user/Public/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -665,7 +665,7 @@
         "uuid": "08194e85-bd68-4a19-8875-37c4ef03beff"
       }
     ],
-    "used_designators": "1,#PWR6-14,C12,D9,J1,LS1,R2-5,U2",
+    "used_designators": "#PWR6-14,1,C12,D9-16,J1,LS1,R2-5,U2",
     "variants": []
   },
   "sheets": [
